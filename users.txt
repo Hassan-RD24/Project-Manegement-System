@@ -1,0 +1,5 @@
+admin|admin123|ADMIN
+leader|leader123|TEAM_LEADER
+pm|pm123|PROJECT_MANAGER
+karim|1234|EMPLOYEE
+youssef|5678|EMPLOYEE
